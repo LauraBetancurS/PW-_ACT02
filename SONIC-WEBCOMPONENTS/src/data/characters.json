@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Sonic the Hedgehog",
+    "species": "Hedgehog",
+    "abilities": ["Super speed", "Spin attack"],
+    "image": "https://sonicworldfangame.com/wp-content/uploads/2021/06/sonic_render_1.png?w=309&h=309"
+  },
+  {
+    "name": "Tails (Miles Prower)",
+    "species": "Fox",
+    "abilities": ["Flight", "Engineering"],
+    "image": "https://static.wikitide.net/deathbattlewiki/9/91/Portrait.tails.png"
+  },
+  {
+    "name": "Knuckles the Echidna",
+    "species": "Echidna",
+    "abilities": ["Strength", "Climbing"],
+    "image": "https://mario.wiki.gallery/images/thumb/8/85/Knuckles2_Rio2016.png/1200px-Knuckles2_Rio2016.png"
+  }
+]
